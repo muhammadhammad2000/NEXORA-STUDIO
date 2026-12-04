@@ -1,0 +1,8 @@
+{
+  "name": "VELL — Create a Character",
+  "description": "Interactive virtual character styling studio with outfit reveal wipes, color grading filters, realism tuning, and undo/redo history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
